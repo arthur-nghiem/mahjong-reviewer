@@ -10,9 +10,6 @@
 <div align="center">
 
 [![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)](https://www.python.org/downloads/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-0.100-green.svg)](https://fastapi.tiangolo.com/)
-[![Docker](https://img.shields.io/badge/Docker-ready-blue.svg)](https://www.docker.com/)
-[![AWS ECS](https://img.shields.io/badge/AWS-ECS-orange.svg)](https://aws.amazon.com/ecs/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 </div>
@@ -25,7 +22,6 @@
       <a href="#about-the-project">About The Project</a>
       <ul>
             <li><a href="#features">Features</a></li>
-            <li><a href="#livedemo">Live Demo</a></li>
             <li><a href="#screenshots">Screenshots</a></li>
         </ul>
     </li>
@@ -56,23 +52,11 @@ This application analyzes your riichi mahjong game log, producing an html game r
 
 ### Features
 
-- 🎯 **AI-Powered Analysis**: Neural network trained on 10,000 games
-- 📊 **Visual Game Replay**: Interactive HTML review with tile graphics
-- 🎮 **Mahjong Soul Support**: Import games from Mahjong Soul
-
-### Live Demo
-**Try it now:** https://mahjong-reviewer.com
-
-Click "Try Demo" or upload a Mahjong Soul `.jsonl` game log to see AI analysis in action.
-
-**Tech Stack:** PyTorch • FastAPI • Docker • AWS (ECS/ALB/S3/ACM)
+- **AI-Powered Analysis**: Neural network trained on 10,000 games
+- **Visual Game Replay**: Interactive HTML review with tile graphics
+- **Mahjong Soul Support**: Import games from Mahjong Soul
 
 ### Screenshots
-<div align="center">
-  <img src="docs/img/frontend-screenshot.png" alt="Application front-end" width="350"/>
-  <p><em>Front-end web interface to submit a game log for analysis</em></p>
-</div>
-
 <div align="center">
   <img src="docs/img/game_review_screenshot.png" alt="Game Review Example" width="500"/>
   <p><em>Example of AI-powered move analysis</em></p>
